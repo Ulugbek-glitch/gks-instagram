@@ -1,46 +1,4 @@
 {
-  "2026-11-12": {
-    "question": "🎓 GKS-U grantida bakalavr davrida oylik stipendiya qancha (2027-yil yo‘riqnomasi)?",
-    "options": ["900 000 von", "1 000 000 von", "1 130 000 von", "1 200 000 von"],
-    "correct": 3,
-    "explanation": "Bakalavr davrida oyiga 1 200 000 von. 1 130 000 von — koreys tili kursi yilidagi stipendiya. Manba: 2027 GKS-U yo‘riqnomasi (NIIED)."
-  },
-  "2026-11-13": {
-    "question": "🇰🇷 Koreyadagi ko‘plab binolarning liftida qaysi qavat raqami o‘rniga «F» harfi yoziladi?",
-    "options": ["13-qavat", "4-qavat", "9-qavat", "7-qavat"],
-    "correct": 1,
-    "explanation": "4 koreyschada 사 (sa) deb o‘qiladi va «o‘lim» ma’nosidagi 死 (sa) bilan ohangdosh. Shuning uchun ko‘p liftlarda 4 o‘rniga «F» (four) yoziladi."
-  },
-  "2026-11-14": {
-    "question": "🇰🇷 Do‘konda kassir «Paket kerakmi?» deb so‘radi. «Yo‘q, kerak emas, rahmat» demoqchisiz. Qaysi ibora mos?",
-    "options": ["주세요 (juseyo)", "몰라요 (mollayo)", "괜찮아요 (gwaenchanayo)", "맞아요 (majayo)"],
-    "correct": 2,
-    "explanation": "괜찮아요 — «hammasi joyida». Taklifni muloyim rad etishda («kerak emas, rahmat») va «tuzukman» ma’nosida ham ishlatiladi."
-  },
-  "2026-11-15": {
-    "question": "🇰🇷 2023-yil iyunidan beri Koreyada rasmiy hujjatlarda yosh qanday hisoblanadi?",
-    "options": ["Tug‘ilganda 1 yosh, har yangi yilda +1", "Xalqaro tartibda — tug‘ilgan kundan boshlab", "Qamariy taqvim bo‘yicha", "Maktabga borgan yildan boshlab"],
-    "correct": 1,
-    "explanation": "2023-yil 28-iyundan rasmiy hujjatlarda xalqaro yosh — 만 나이 qo‘llanadi. Kundalik suhbatda eski «koreyscha yosh» hisobi hali ham uchraydi."
-  },
-  "2026-11-16": {
-    "question": "🇰🇷 초급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 저는 지금 버스를 ___.",
-    "options": ["타요", "마셔요", "입어요", "써요"],
-    "correct": 0,
-    "explanation": "Transportga «minmoq» — 타다: 버스를 타요. 마시다 — ichmoq, 입다 — kiymoq, 쓰다 — yozmoq."
-  },
-  "2026-11-17": {
-    "question": "🇰🇷 초급 · Grammatika. Bo‘sh joyga qaysi qo‘shimcha mos? 저는 사과___ 좋아해요.",
-    "options": ["가", "에", "를", "을"],
-    "correct": 2,
-    "explanation": "좋아하다 tushum kelishigini oladi. Unli bilan tugasa 를, undosh bilan tugasa 을: 사과를, 빵을. 가 esa 좋다 bilan: 사과가 좋아요."
-  },
-  "2026-11-18": {
-    "question": "🇰🇷 중급 · So‘z. «Va’dasida turmoq, va’dani bajarmoq» koreyscha qanday? 약속을 ___",
-    "options": ["잡다", "지키다", "막다", "세우다"],
-    "correct": 1,
-    "explanation": "약속을 지키다 — va’dada turmoq. 약속을 잡다 — uchrashuv vaqtini belgilamoq. 세우다 rejaga ishlatiladi: 계획을 세우다 — reja tuzmoq."
-  },
   "2026-11-19": {
     "question": "🇰🇷 중급 · Grammatika. Bo‘sh joyga mos shaklni tanlang: 비가 많이 ( ) 우산을 가져가세요.",
     "options": ["오지만", "와서", "오려고", "오니까"],
@@ -148,5 +106,47 @@
     "options": ["Kasb egasi, mutaxassis", "-lashuv, aylanish", "Bino, joy", "Rasm, surat"],
     "correct": 1,
     "explanation": "-화 (化) — «-lashuv, aylanish»: 세계화 — globallashuv, 자동화 — avtomatlashtirish, 고령화 — aholining qarishi. 수채화 dagi 화 (畫) esa «rasm» ma’nosida."
+  },
+  "2026-12-07": {
+    "question": "🇰🇷 초급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 우리 집에 고양이가 두 ___ 있어요.",
+    "options": ["명", "권", "마리", "장"],
+    "correct": 2,
+    "explanation": "Hayvon, baliq va hasharotlar 마리 bilan sanaladi: 고양이 두 마리. 명 — odamlar uchun, 권 — kitoblar uchun, 장 — qog‘oz, chipta kabi yupqa yassi narsalar uchun."
+  },
+  "2026-12-08": {
+    "question": "🇰🇷 초급 · Grammatika. Borishni xohlaysiz, lekin kasalsiz. «Bora olmayman» ma’nosini beradigan shaklni tanlang: 오늘은 아파서 친구 생일 파티에 ( ).",
+    "options": ["못 가요", "안 가요", "갈 수 있어요", "갈 거예요"],
+    "correct": 0,
+    "explanation": "못 — xohlasangiz ham qila olmaysiz: 못 가요 «bora olmayman». 안 — oddiy inkor yoki o‘z xohishingiz bilan qilmaslik: 안 가요 «bormayman»."
+  },
+  "2026-12-09": {
+    "question": "🇰🇷 중급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 약을 먹었는데 ___ 더 아파졌어요.",
+    "options": ["드디어", "별로", "겨우", "오히려"],
+    "correct": 3,
+    "explanation": "오히려 — kutilganning aksi: «dori ichdim, lekin aksincha ahvolim yomonlashdi». 드디어 — uzoq kutilgan narsa ro‘y berganda «nihoyat». 별로 faqat inkor bilan keladi: 별로 안 좋아요."
+  },
+  "2026-12-10": {
+    "question": "🇰🇷 중급 · Grammatika. «Kechikib qolishdan xavotirlanib» ma’nosini beradigan shaklni tanlang: 수업에 ( ) 택시를 탔어요.",
+    "options": ["늦으려고", "늦을까 봐", "늦어도", "늦는 동안"],
+    "correct": 1,
+    "explanation": "-(으)ㄹ까 봐 — biror narsa bo‘lishidan xavotirlanib: «darsga kechikmay deb taksiga o‘tirdim». -(으)려고 esa maqsadni bildiradi: 늦으려고 — «kechikish uchun»."
+  },
+  "2026-12-11": {
+    "question": "🇰🇷 고급 · Ibora. «결과도 안 나왔는데 벌써 김칫국부터 마시네요.» Bu gap nimani anglatadi?",
+    "options": ["Natijadan xavotirlanyapsiz", "Ovqatni sho‘rvadan boshlayapsiz", "Natija aniq bo‘lmasdan oldindan quvonyapsiz", "Hech narsaga e’tibor bermayapsiz"],
+    "correct": 2,
+    "explanation": "Maqoldan: 떡 줄 사람은 생각도 않는데 김칫국부터 마신다 — «tteok (guruch pishirig‘i) beradigan odam o‘ylab ham ko‘rmagan, siz esa kimchi suvini ichyapsiz». Ya’ni natija aniq bo‘lmay turib quvonmoq."
+  },
+  "2026-12-12": {
+    "question": "🇰🇷 고급 · Grammatika. «Maqtov u yoqda tursin, faqat tanbeh eshitdim» ma’nosini beradigan shaklni tanlang: 칭찬을 ( ) 혼만 났어요.",
+    "options": ["받는 반면에", "받다 보면", "받을수록", "받기는커녕"],
+    "correct": 3,
+    "explanation": "-기는커녕 — «…u yoqda tursin»: kutilgan narsa bo‘lmadi, aksincha yomonrog‘i bo‘ldi. -는 반면에 esa ikki holatni qiyoslaydi: 형은 키가 큰 반면에 동생은 작아요."
+  },
+  "2026-12-13": {
+    "question": "🇰🇷 초급 · So‘z tuzilishi. 외할머니, 외할아버지, 외삼촌 so‘zlaridagi 외- (外) qismi nimani bildiradi?",
+    "options": ["Ota tomon", "Ona tomon", "Yoshi katta", "Uzoq qarindosh"],
+    "correct": 1,
+    "explanation": "외 (外) — «tashqi». Ona tomon qarindoshlarni ota tomondagilardan ajratish uchun nom oldiga 외- qo‘shiladi: 외할머니 — onaning onasi, 외삼촌 — tog‘a. Ona tomon oila — 외가."
   }
 }
