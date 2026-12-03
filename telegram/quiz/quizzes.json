@@ -1,46 +1,4 @@
 {
-  "2026-11-19": {
-    "question": "🇰🇷 중급 · Grammatika. Bo‘sh joyga mos shaklni tanlang: 비가 많이 ( ) 우산을 가져가세요.",
-    "options": ["오지만", "와서", "오려고", "오니까"],
-    "correct": 3,
-    "explanation": "Sabab + buyruq (-세요) bo‘lsa -(으)니까 ishlatiladi: 오니까. -아서/어서 dan keyin buyruq yoki taklif kelmaydi."
-  },
-  "2026-11-20": {
-    "question": "🇰🇷 고급 · Ibora. «그 사람은 발이 넓어요.» Bu gap nimani anglatadi?",
-    "options": ["Uning oyog‘i katta", "Uning tanish-bilishi ko‘p", "U ko‘p sayohat qiladi", "U tez yuradi"],
-    "correct": 1,
-    "explanation": "발이 넓다 — so‘zma-so‘z «oyog‘i keng», ma’nosi «tanishlari ko‘p». Bu 관용구 (turg‘un ibora): so‘zlar alohida ma’nosidan boshqa ma’no beradi."
-  },
-  "2026-11-21": {
-    "question": "🇰🇷 고급 · Grammatika. Bo‘sh joyga mos shaklni tanlang: 늦잠을 자는 ( ) 수업에 늦었어요.",
-    "options": ["덕분에", "대신에", "바람에", "김에"],
-    "correct": 2,
-    "explanation": "-는 바람에 — kutilmagan sabab tufayli yomon natija: «uxlab qolganim sababli darsga kechikdim». Yaxshi natija uchun -(으)ㄴ 덕분에 ishlatiladi."
-  },
-  "2026-11-22": {
-    "question": "🇰🇷 초급 · So‘z tuzilishi. 학교, 학생, 대학교 so‘zlaridagi umumiy 학 (學) qismi nimani anglatadi?",
-    "options": ["Bino", "Odam", "Katta", "O‘qish, ta’lim"],
-    "correct": 3,
-    "explanation": "학 (學) — «o‘qish». 교 (校) — maktab, 생 (生) — hayot, kishi, 대 (大) — katta. Demak 대학교 — «katta maktab», ya’ni universitet."
-  },
-  "2026-11-23": {
-    "question": "🇰🇷 초급 · So‘z. «크다» (katta) so‘zining zid ma’nolisi qaysi?",
-    "options": ["작다", "많다", "길다", "높다"],
-    "correct": 0,
-    "explanation": "크다 ↔ 작다 (katta — kichik). Boshqalari ham juft: 많다 ↔ 적다 (ko‘p — oz), 길다 ↔ 짧다 (uzun — qisqa), 높다 ↔ 낮다 (baland — past)."
-  },
-  "2026-11-24": {
-    "question": "🇰🇷 초급 · Grammatika. Bo‘sh joyga qaysi qo‘shimcha mos? 저는 도서관___ 공부해요.",
-    "options": ["에", "에서", "를", "로"],
-    "correct": 1,
-    "explanation": "Harakat bajariladigan joy — 에서: 도서관에서 공부해요. 에 — borish yo‘nalishi yoki turgan joy: 도서관에 가요, 집에 있어요."
-  },
-  "2026-11-25": {
-    "question": "🇰🇷 중급 · So‘z. Yaqin do‘stingiz vataniga butunlay qaytyapti, ayrilish sizni g‘amgin qilyapti. Qaysi so‘z mos? 친구가 고향으로 돌아가서 ___.",
-    "options": ["답답해요", "귀찮아요", "섭섭해요", "부러워요"],
-    "correct": 2,
-    "explanation": "섭섭하다 — ayrilish yoki e’tiborsizlikdan ko‘ngil g‘ash bo‘lishi. 답답하다 — siqilmoq, 귀찮다 — erinmoq, 부럽다 — havas qilmoq."
-  },
   "2026-11-26": {
     "question": "🇰🇷 중급 · Grammatika. Maqsadni bildiruvchi shaklni tanlang: 한국 대학교에 ( ) 한국어를 배우고 있어요.",
     "options": ["입학해서", "입학하면", "입학하지만", "입학하려고"],
@@ -148,5 +106,47 @@
     "options": ["Ota tomon", "Ona tomon", "Yoshi katta", "Uzoq qarindosh"],
     "correct": 1,
     "explanation": "외 (外) — «tashqi». Ona tomon qarindoshlarni ota tomondagilardan ajratish uchun nom oldiga 외- qo‘shiladi: 외할머니 — onaning onasi, 외삼촌 — tog‘a. Ona tomon oila — 외가."
+  },
+  "2026-12-14": {
+    "question": "🇰🇷 초급 · So‘z. Siz yigitsiz va akangiz haqida gapiryapsiz. Bo‘sh joyga mos so‘zni tanlang: 제 ___ 이름은 민수예요.",
+    "options": ["오빠", "누나", "형", "언니"],
+    "correct": 2,
+    "explanation": "Yigit akasini 형, qiz esa 오빠 deydi. Opani yigit 누나, qiz esa 언니 deydi. Bu so‘zlar bilan yoshi kattaroq yaqin tanishlarga ham murojaat qilinadi."
+  },
+  "2026-12-15": {
+    "question": "🇰🇷 초급 · Grammatika. Do‘stingizni kinoga taklif qilyapsiz: «Dam olish kuni birga kino ko‘ramizmi?» Mos shaklni tanlang: 주말에 같이 영화를 ( )?",
+    "options": ["봤어요", "볼까요", "보세요", "봐야 해요"],
+    "correct": 1,
+    "explanation": "-(으)ㄹ까요? — birga biror ish qilishni taklif qilish: «ko‘ramizmi?». 보세요 — iltimos yoki buyruq («ko‘ring»), 봤어요 — o‘tgan zamon («ko‘rdingizmi?»)."
+  },
+  "2026-12-16": {
+    "question": "🇰🇷 중급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 늦게 일어나서 학교 버스를 ___.",
+    "options": ["잃어버렸어요", "잊어버렸어요", "떨어뜨렸어요", "놓쳤어요"],
+    "correct": 3,
+    "explanation": "놓치다 — transportga ulgurmay qolmoq yoki imkoniyatni qo‘ldan boy bermoq: 버스를 놓쳤어요. 잃어버리다 — narsani yo‘qotmoq (지갑을 잃어버렸어요), 잊어버리다 — unutmoq."
+  },
+  "2026-12-17": {
+    "question": "🇰🇷 중급 · Grammatika. «Ertaroq yo‘lga chiqsam bo‘lardi» degan afsusni bildiradigan shaklni tanlang: 길이 많이 막히네요. 좀 더 일찍 ( ).",
+    "options": ["출발할 걸 그랬어요", "출발하는 편이에요", "출발하는 중이에요", "출발하나 봐요"],
+    "correct": 0,
+    "explanation": "-(으)ㄹ 걸 그랬다 — qilinmagan ishdan afsuslanish: «ertaroq chiqsam bo‘lardi». -는 편이다 — moyillik («odatda ertaroq chiqaman»), -나 보다 — taxmin («chiqyapti shekilli»)."
+  },
+  "2026-12-18": {
+    "question": "🇰🇷 고급 · Ibora. «관광지에서 기념품을 사다가 바가지를 썼어요.» Bu gap nimani anglatadi?",
+    "options": ["Esdalik sovg‘asini arzonga oldim", "Savdolashib narxni tushirdim", "Ortiqcha qimmat to‘lab, aldanib qoldim", "Sovg‘a tanlashga qiynaldim"],
+    "correct": 2,
+    "explanation": "바가지를 쓰다 — haqiqiy narxdan ancha qimmat to‘lab aldanmoq. Sotuvchi haqida esa 바가지를 씌우다 deyiladi. 바가지 — qovoqni ikkiga bo‘lib yasalgan cho‘mich."
+  },
+  "2026-12-19": {
+    "question": "🇰🇷 고급 · Grammatika. Rasmiy nutq: «Yordamingiz uchun minnatdorchilik bildirishdan boshqa so‘zim yo‘q» ma’nosini beradigan shaklni tanlang: 도와주셔서 그저 감사할 ( ).",
+    "options": ["뻔했습니다", "리가 없습니다", "지경입니다", "따름입니다"],
+    "correct": 3,
+    "explanation": "-(으)ㄹ 따름이다 — «faqat …, xolos»; rasmiy nutq va xatlarda ko‘p ishlatiladi: 감사할 따름입니다. -(으)ㄹ 지경이다 — «…darajaga yetmoq», ko‘pincha og‘ir holat: 피곤해서 쓰러질 지경이에요."
+  },
+  "2026-12-20": {
+    "question": "🇰🇷 중급 · So‘z tuzilishi. 학생증, 자격증, 신분증 so‘zlaridagi -증 (證) qismi nimani bildiradi?",
+    "options": ["Kasallik alomati", "Guvohnoma, tasdiqlovchi hujjat", "Imtihon, sinov", "Ish, kasb"],
+    "correct": 1,
+    "explanation": "증 (證) — «isbot, guvohnoma»: 학생증 — talaba guvohnomasi, 자격증 — malaka sertifikati, 신분증 — shaxsni tasdiqlovchi hujjat. 건망증 (unutuvchanlik) dagi 증 (症) esa «kasallik alomati»."
   }
 }
