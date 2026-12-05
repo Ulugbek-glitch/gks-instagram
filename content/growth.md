@@ -24,7 +24,7 @@ Bu fayl AGENT.md va content/plan.md bilan birga o'qiladi. Ular bilan zid kelsa, 
    - "Do'stingizga yuboring": DM orqali yuborish yangi odamlarga yetib borishning eng kuchli signali.
    - Har 5-postda bir marta — GKS Academics bepul konsultatsiyasi.
 5. **Caption chaqirig'i:** "Do'stingizga yuboring" yoki "Saqlab qo'ying", keyin "Obuna bo'ling — har kuni GKS bo'yicha foydali kontent".
-6. **Aloqa bloki:** Telegram va sayt `brand.json` dan olinadi. Telefon raqami faqat `gks-academics` ustunidagi postlarda yoziladi.
+6. **Aloqa bloki:** Telegram va sayt `brand.json` dan olinadi. **Telefon raqami hech qachon yozilmaydi** — izohda ham, slaydda ham, Telegram matnida ham (Ulugbek, 2026-12-06).
 
 ## 2. Karusel mavzulari jadvali
 Sananing mavzusi shu jadvalda bo'lsa, shuni yozing. Bu jadval plan.md dagi navbatdan ustun. Jadvalda bo'lmagan sanalarda plan.md bo'yicha ish ko'riladi.
