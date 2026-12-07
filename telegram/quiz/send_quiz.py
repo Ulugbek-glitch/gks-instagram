@@ -11,6 +11,8 @@ quizzes.json:
     correct — to'g'ri variantning 0 dan boshlanadigan tartib raqami.
 Limitlar: savol 1–300 belgi, 2–10 variant (har biri 1–100 belgi), izoh ≤200 belgi va ≤2 qator tashlash.
 elonlar.json: {"2026-11-09": "e'lon matni (≤4096 belgi)", ...}
+    Rasmli e'lon: {"SANA": {"text": "...", "html": "telegram/quiz/elon/SANA.html"}} — rasm elon_rasm.py
+    bilan yasaladi; matn ≤1024 bo'lsa rasm izohi bo'ladi, aks holda rasmdan keyin alohida xabar.
 
 Ishga tushiruvchi: telegram/send_post.py (telegram.yml: har kuni 20:37 Toshkent) yoki qo'lda.
 Muhit: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (standart @gks_academic),
@@ -110,6 +112,87 @@ def send(token, chat, date, now, state, key, what, method, fields):
     return 0
 
 
+def send_photo(token, photo, fields):
+    """sendPhoto (multipart). Qaytaradi: xabar."""
+    import uuid
+    boundary = uuid.uuid4().hex
+    body = bytearray()
+    for name, value in fields.items():
+        body += f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n'.encode()
+        body += str(value).encode() + b"\r\n"
+    body += (f'--{boundary}\r\nContent-Disposition: form-data; name="photo"; filename="{photo.name}"\r\n'
+             f"Content-Type: image/jpeg\r\n\r\n").encode() + photo.read_bytes() + b"\r\n"
+    body += f"--{boundary}--\r\n".encode()
+    base = os.environ.get("TELEGRAM_API", "https://api.telegram.org")
+    req = urllib.request.Request(f"{base}/bot{token}/sendPhoto", data=bytes(body),
+                                 headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            data = json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            data = json.loads(e.read().decode() or "{}")
+        except ValueError:
+            data = {"description": str(e.reason)}
+        data.setdefault("error_code", e.code)
+    if not data.get("ok"):
+        raise RuntimeError(f"Telegram xatosi {data.get('error_code')}: {data.get('description')}")
+    return data["result"]
+
+
+def send_note_with_photo(token, chat, date, now, state, note):
+    """E'lon rasm bilan: {"text": "...", "html": "telegram/quiz/elon/SANA.html"}.
+    Rasm yasalmasa — faqat matn. Matn 1024 belgidan uzun bo'lsa: avval rasm, keyin matn alohida."""
+    import tempfile
+    key = f"elon:{date}"
+    text = (note.get("text") or "").strip()
+    if not 1 <= u16(text) <= 4096:
+        log(f"::warning::{date}: e'lon matni bo'sh yoki 4096 belgidan uzun — yuborilmadi.")
+        return 1
+    photo = None
+    tmp = Path(tempfile.mkdtemp())
+    html_rel = note.get("html")
+    if html_rel:
+        try:
+            sys.path.insert(0, str(HERE))
+            import elon_rasm
+            out = tmp / f"elon_{date}.jpg"
+            if elon_rasm.render(HERE.parents[1] / html_rel, out):
+                photo = out
+        except Exception as e:  # rasm xatosi matnni to'xtatmaydi
+            log(f"::warning::{date}: e'lon rasmi yasalmadi — {e}")
+    text_fields = {"chat_id": chat, "text": text, "link_preview_options": json.dumps({"is_disabled": True})}
+    if not photo:
+        return send(token, chat, date, now, state, key, "e'lon (rasmsiz)", "sendMessage", text_fields)
+    fits = u16(text) <= 1024
+    fields = {"chat_id": chat}
+    if fits:
+        fields["caption"] = text
+    try:
+        msg = send_photo(token, photo, fields)
+    except (RuntimeError, urllib.error.URLError, TimeoutError, OSError) as e:
+        log(f"::warning::{date}: rasm yuborilmadi ({e}) — matn yolg'iz yuboriladi.")
+        return send(token, chat, date, now, state, key, "e'lon (rasmsiz)", "sendMessage", text_fields)
+    state[key] = {"sent_at": now.isoformat(timespec="seconds"), "chat": chat,
+                  "message_id": msg.get("message_id"), "photo": True}
+    save(state)  # rasm ketdi — qayta yuborilmaydi
+    if fits:
+        log(f"{date}: e'lon rasm bilan yuborildi -> {chat}")
+        summary(f"✅ {date}: e'lon (rasm + matn) {chat} kanaliga yuborildi.")
+        return 0
+    try:
+        msg2 = api(token, "sendMessage", text_fields)
+    except (RuntimeError, urllib.error.URLError, TimeoutError, OSError) as e:
+        log(f"::error::{date}: e'lon rasmi ketdi, lekin matni yuborilmadi — {e}")
+        summary(f"❌ {date}: e'lon rasmi ketdi, matni yuborilmadi — {e}")
+        return 1
+    state[key]["text_message_id"] = msg2.get("message_id")
+    save(state)
+    log(f"{date}: e'lon yuborildi (rasm, keyin matn) -> {chat}")
+    summary(f"✅ {date}: e'lon (rasm + matn) {chat} kanaliga yuborildi.")
+    return 0
+
+
 def main():
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip() or "@gks_academic"
@@ -134,6 +217,9 @@ def main():
     rc = 0
 
     note = load(NOTES).get(date)
+    if isinstance(note, dict) and f"elon:{date}" not in state:
+        rc |= send_note_with_photo(token, chat, date, now, state, note)
+        note = None
     if note and f"elon:{date}" not in state:
         if not 1 <= u16(note) <= 4096:
             log(f"::warning::{date}: e'lon bo'sh yoki 4096 belgidan uzun — yuborilmadi.")
