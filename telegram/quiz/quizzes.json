@@ -1,46 +1,4 @@
 {
-  "2026-11-26": {
-    "question": "🇰🇷 중급 · Grammatika. Maqsadni bildiruvchi shaklni tanlang: 한국 대학교에 ( ) 한국어를 배우고 있어요.",
-    "options": ["입학해서", "입학하면", "입학하지만", "입학하려고"],
-    "correct": 3,
-    "explanation": "-(으)려고 — maqsad: «kirish uchun koreys tilini o‘rganyapman». -아서 — sabab yoki ketma-ketlik, -(으)면 — shart, -지만 — qarama-qarshilik."
-  },
-  "2026-11-27": {
-    "question": "🇰🇷 고급 · Ibora. «요즘 눈코 뜰 새 없어요.» Bu gap nimani anglatadi?",
-    "options": ["Juda bandman", "Uyqum kelyapti", "Ko‘zim og‘riyapti", "Hech narsani ko‘rmayapman"],
-    "correct": 0,
-    "explanation": "눈코 뜰 새 없다 — «ko‘z va burunni ochishga ham vaqt yo‘q», ya’ni juda band. Ko‘pincha 바쁘다 bilan: 눈코 뜰 새 없이 바빠요."
-  },
-  "2026-11-28": {
-    "question": "🇰🇷 고급 · Grammatika. «Yiqilishimga sal qoldi» ma’nosini qaysi shakl beradi? 길이 미끄러워서 ( ).",
-    "options": ["넘어질 줄 알았어요", "넘어질 뻔했어요", "넘어지곤 했어요", "넘어지기로 했어요"],
-    "correct": 1,
-    "explanation": "-(으)ㄹ 뻔하다 — deyarli sodir bo‘ldi, lekin bo‘lmadi. -곤 하다 — odatda shunday qilardim, -기로 하다 — shunday qilishga qaror qildim."
-  },
-  "2026-11-29": {
-    "question": "🇰🇷 중급 · So‘z tuzilishi. 맨발, 맨손 so‘zlaridagi 맨- old qo‘shimchasi nimani bildiradi?",
-    "options": ["Eng", "Katta", "Hech narsasiz, yalang", "Yangi"],
-    "correct": 2,
-    "explanation": "맨- — «yalang»: 맨발 — yalangoyoq, 맨손 — yalang qo‘l. 맨 앞, 맨 처음 dagi 맨 esa «eng» ma’noli alohida so‘z, u ajratib yoziladi."
-  },
-  "2026-11-30": {
-    "question": "🇰🇷 초급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 날씨가 추워서 장갑을 ___.",
-    "options": ["입어요", "신어요", "차요", "껴요"],
-    "correct": 3,
-    "explanation": "Qo‘lqop va uzuk — 끼다: 장갑을 껴요. Kiyim — 입다, poyabzal va paypoq — 신다, soat — 차다. «Kiymoq» fe’li narsaga qarab tanlanadi."
-  },
-  "2026-12-01": {
-    "question": "🇰🇷 초급 · Grammatika. «Bugun o‘qishim kerak» ma’nosini beradigan shaklni tanlang: 내일 시험이 있어서 오늘 ( ).",
-    "options": ["공부해야 해요", "공부해도 돼요", "공부하면 안 돼요", "공부하지 마세요"],
-    "correct": 0,
-    "explanation": "-아/어야 하다 — majburiyat: «o‘qishim kerak». -아/어도 되다 — ruxsat («o‘qisangiz bo‘ladi»), -(으)면 안 되다 — «o‘qish mumkin emas», -지 마세요 — «o‘qimang»."
-  },
-  "2026-12-02": {
-    "question": "🇰🇷 중급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 이번 학기 ___이 너무 비싸서 장학금을 신청했어요.",
-    "options": ["학점", "용돈", "등록금", "전공"],
-    "correct": 2,
-    "explanation": "등록금 — universitetga to‘lanadigan o‘qish to‘lovi. 장학금 — stipendiya, grant; 용돈 — cho‘ntak puli. GKS granti o‘qish to‘lovini qoplaydi."
-  },
   "2026-12-03": {
     "question": "🇰🇷 중급 · Grammatika. Bo‘sh joyga mos shaklni tanlang: 제가 음식을 ( ) 음료수를 사 오세요.",
     "options": ["준비해서", "준비할 테니까", "준비하느라고", "준비하더니"],
@@ -148,5 +106,47 @@
     "options": ["Kasallik alomati", "Guvohnoma, tasdiqlovchi hujjat", "Imtihon, sinov", "Ish, kasb"],
     "correct": 1,
     "explanation": "증 (證) — «isbot, guvohnoma»: 학생증 — talaba guvohnomasi, 자격증 — malaka sertifikati, 신분증 — shaxsni tasdiqlovchi hujjat. 건망증 (unutuvchanlik) dagi 증 (症) esa «kasallik alomati»."
+  },
+  "2026-12-21": {
+    "question": "🇰🇷 초급 · So‘z. Bugun dushanba, imtihon esa chorshanba kuni. Bo‘sh joyga mos so‘zni tanlang: ___ 시험이 있어요.",
+    "options": ["어제", "내일", "그저께", "모레"],
+    "correct": 3,
+    "explanation": "모레 — ertadan keyingi kun: bugun dushanba bo‘lsa, 내일 — seshanba, 모레 — chorshanba. 어제 — kecha, 그저께 — kechadan oldingi kun."
+  },
+  "2026-12-22": {
+    "question": "🇰🇷 초급 · Grammatika. Do‘stingizga maslahat beryapsiz: «Koreyaga borsangiz, kimchini albatta tatib ko‘ring». Mos shaklni tanlang: 한국에 가면 김치를 꼭 ( ).",
+    "options": ["먹어 보세요", "먹어 봤어요", "먹고 싶어요", "먹고 있어요"],
+    "correct": 0,
+    "explanation": "-아/어 보세요 — «…ib ko‘ring»: biror narsani sinab ko‘rishni maslahat berish, ko‘pincha 한번 bilan: 한번 먹어 보세요. 먹어 봤어요 esa o‘tgan tajriba: «tatib ko‘rganman»."
+  },
+  "2026-12-23": {
+    "question": "🇰🇷 중급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 어제 산 옷이 작아서 큰 사이즈로 ___했어요.",
+    "options": ["환불", "할인", "교환", "계산"],
+    "correct": 2,
+    "explanation": "교환 — boshqasiga almashtirish: 큰 사이즈로 교환했어요. 환불 — to‘langan pulni qaytarish, 할인 — chegirma, 계산하다 — to‘lamoq, hisob-kitob qilmoq."
+  },
+  "2026-12-24": {
+    "question": "🇰🇷 중급 · Grammatika. O‘zingiz ko‘rgan narsani aytyapsiz: «Kecha Myeongdongga bordim, odam juda ko‘p ekan». Mos shaklni tanlang: 어제 명동에 갔는데 사람이 정말 ( ).",
+    "options": ["많대요", "많더라고요", "많을 거예요", "많아야 해요"],
+    "correct": 1,
+    "explanation": "-더라고요 — o‘zingiz ko‘rgan yoki boshdan kechirgan narsani eslab aytish: «odam juda ko‘p ekan». -대요 — boshqadan eshitgan gap: 많대요 — «ko‘p emish»."
+  },
+  "2026-12-25": {
+    "question": "🇰🇷 고급 · Ibora. «동생이 크리스마스 케이크를 혼자 다 먹고 시치미를 뗐어요.» Bu gapdagi 시치미를 떼다 nimani anglatadi?",
+    "options": ["Aybini tan olib, kechirim so‘ramoq", "Ko‘p yeb, qorni og‘rib qolmoq", "Uyalib, yuzi qizarib ketmoq", "O‘zini hech narsa bilmaganga solmoq"],
+    "correct": 3,
+    "explanation": "시치미를 떼다 — qilgan ishini yashirib, o‘zini bilmaganga solmoq. 시치미 — lochin dumiga bog‘langan, egasining ismi va manzili yozilgan yorliq: begona lochinni tutganlar uni uzib tashlagan."
+  },
+  "2026-12-26": {
+    "question": "🇰🇷 고급 · Grammatika. «Intervyuda haddan tashqari hayajonlanganimdan hech narsa deya olmadim» ma’nosini beradigan shaklni tanlang: 면접에서 너무 ( ) 아무 말도 못 했어요.",
+    "options": ["긴장한 나머지", "긴장하는 김에", "긴장할 겸", "긴장하는 한"],
+    "correct": 0,
+    "explanation": "-(으)ㄴ 나머지 — haddan oshgan his yoki holat tufayli kutilmagan, ko‘pincha yomon natija. -는 김에 esa «yo‘l-yo‘lakay, shu bahonada»: 은행에 가는 김에 우체국에도 들렀어요."
+  },
+  "2026-12-27": {
+    "question": "🇰🇷 고급 · So‘z tuzilishi. 합격률, 경쟁률, 환율 so‘zlaridagi -률/-율 (率) qismi nimani bildiradi?",
+    "options": ["Qonun, qoida", "Qator, ro‘yxat", "Nisbat, ko‘rsatkich", "Natija, xulosa"],
+    "correct": 2,
+    "explanation": "-률/-율 (率) — nisbat: 합격률 — o‘tish foizi, 경쟁률 — tanlov nisbati, 환율 — valyuta kursi. Unli va ㄴ dan keyin 율 yoziladi: 환율, 비율. 법률 dagi 률 (律) esa «qonun»."
   }
 }
