@@ -1,46 +1,4 @@
 {
-  "2026-12-03": {
-    "question": "🇰🇷 중급 · Grammatika. Bo‘sh joyga mos shaklni tanlang: 제가 음식을 ( ) 음료수를 사 오세요.",
-    "options": ["준비해서", "준비할 테니까", "준비하느라고", "준비하더니"],
-    "correct": 1,
-    "explanation": "-(으)ㄹ 테니까 — niyat + iltimos: «men ovqat tayyorlayman, siz ichimlik olib keling». Sabab bildiruvchi -아서 dan keyin buyruq kelmaydi, -느라고 da esa ikkala qismning egasi bir xil bo‘ladi."
-  },
-  "2026-12-04": {
-    "question": "🇰🇷 고급 · Ibora. «제 친구는 귀가 얇아요.» Bu gap nimani anglatadi?",
-    "options": ["U boshqalarning gapiga tez ishonadi", "U yaxshi eshitmaydi", "U sir saqlay olmaydi", "U tez xafa bo‘ladi"],
-    "correct": 0,
-    "explanation": "귀가 얇다 — so‘zma-so‘z «qulog‘i yupqa», ma’nosi «birovning gapiga tez ishonadi, tez ko‘nadi». Sir saqlay olmaslik — 입이 가볍다, sir saqlash — 입이 무겁다."
-  },
-  "2026-12-05": {
-    "question": "🇰🇷 고급 · Grammatika. «Boshida hamma xato qiladi, bu tabiiy» ma’nosini beradigan shaklni tanlang: 처음에는 누구나 ( ).",
-    "options": ["실수하는 셈이에요", "실수할 리가 없어요", "실수하는 척해요", "실수하기 마련이에요"],
-    "correct": 3,
-    "explanation": "-기 마련이다 — tabiiy, muqarrar hol: «hamma xato qiladi, bu tabiiy». -(으)ㄹ 리가 없다 — «bo‘lishi mumkin emas», -는 척하다 — «o‘zini …ga solmoq»."
-  },
-  "2026-12-06": {
-    "question": "🇰🇷 고급 · So‘z tuzilishi. 세계화, 자동화, 고령화 so‘zlaridagi -화 (化) qo‘shimchasi nimani bildiradi?",
-    "options": ["Kasb egasi, mutaxassis", "-lashuv, aylanish", "Bino, joy", "Rasm, surat"],
-    "correct": 1,
-    "explanation": "-화 (化) — «-lashuv, aylanish»: 세계화 — globallashuv, 자동화 — avtomatlashtirish, 고령화 — aholining qarishi. 수채화 dagi 화 (畫) esa «rasm» ma’nosida."
-  },
-  "2026-12-07": {
-    "question": "🇰🇷 초급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 우리 집에 고양이가 두 ___ 있어요.",
-    "options": ["명", "권", "마리", "장"],
-    "correct": 2,
-    "explanation": "Hayvon, baliq va hasharotlar 마리 bilan sanaladi: 고양이 두 마리. 명 — odamlar uchun, 권 — kitoblar uchun, 장 — qog‘oz, chipta kabi yupqa yassi narsalar uchun."
-  },
-  "2026-12-08": {
-    "question": "🇰🇷 초급 · Grammatika. Borishni xohlaysiz, lekin kasalsiz. «Bora olmayman» ma’nosini beradigan shaklni tanlang: 오늘은 아파서 친구 생일 파티에 ( ).",
-    "options": ["못 가요", "안 가요", "갈 수 있어요", "갈 거예요"],
-    "correct": 0,
-    "explanation": "못 — xohlasangiz ham qila olmaysiz: 못 가요 «bora olmayman». 안 — oddiy inkor yoki o‘z xohishingiz bilan qilmaslik: 안 가요 «bormayman»."
-  },
-  "2026-12-09": {
-    "question": "🇰🇷 중급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 약을 먹었는데 ___ 더 아파졌어요.",
-    "options": ["드디어", "별로", "겨우", "오히려"],
-    "correct": 3,
-    "explanation": "오히려 — kutilganning aksi: «dori ichdim, lekin aksincha ahvolim yomonlashdi». 드디어 — uzoq kutilgan narsa ro‘y berganda «nihoyat». 별로 faqat inkor bilan keladi: 별로 안 좋아요."
-  },
   "2026-12-10": {
     "question": "🇰🇷 중급 · Grammatika. «Kechikib qolishdan xavotirlanib» ma’nosini beradigan shaklni tanlang: 수업에 ( ) 택시를 탔어요.",
     "options": ["늦으려고", "늦을까 봐", "늦어도", "늦는 동안"],
@@ -148,5 +106,47 @@
     "options": ["Qonun, qoida", "Qator, ro‘yxat", "Nisbat, ko‘rsatkich", "Natija, xulosa"],
     "correct": 2,
     "explanation": "-률/-율 (率) — nisbat: 합격률 — o‘tish foizi, 경쟁률 — tanlov nisbati, 환율 — valyuta kursi. Unli va ㄴ dan keyin 율 yoziladi: 환율, 비율. 법률 dagi 률 (律) esa «qonun»."
+  },
+  "2026-12-28": {
+    "question": "🇰🇷 초급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 설탕을 많이 넣어서 커피가 너무 ___.",
+    "options": ["매워요", "달아요", "짜요", "셔요"],
+    "correct": 1,
+    "explanation": "달다 — shirin: shakar ko‘p bo‘lsa, qahva 달아요. 맵다 — achchiq (qalampirdek), 짜다 — sho‘r, 시다 — nordon: 레몬이 셔요."
+  },
+  "2026-12-29": {
+    "question": "🇰🇷 초급 · Grammatika. Bo‘sh joyga qaysi qo‘shimcha mos? 제 동생은 저___ 키가 더 커요.",
+    "options": ["만큼", "하고", "까지", "보다"],
+    "correct": 3,
+    "explanation": "보다 — «…dan»: 동생은 저보다 키가 더 커요 — «ukam mendan baland». 만큼 — «…chalik»: 저만큼 커요 — «menchalik baland». 하고 — «bilan, va», 까지 — «…gacha»."
+  },
+  "2026-12-30": {
+    "question": "🇰🇷 중급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 12월 말에 친구들과 한 해를 마무리하는 ___를 했어요.",
+    "options": ["송년회", "신년회", "환영회", "집들이"],
+    "correct": 0,
+    "explanation": "송년회 (送年會) — yil oxirida o‘tib borayotgan yilni kuzatish uchun o‘tkaziladigan yig‘ilish. 신년회 (新年會) esa yangi yilni kutib olish uchun yil boshida o‘tkaziladi."
+  },
+  "2026-12-31": {
+    "question": "🇰🇷 중급 · Grammatika. «Muntazam o‘qib borsangiz, bir kun kelib TOPIK 6-darajani ham olasiz» ma’nosini beradigan shaklni tanlang: 꾸준히 ( ) 언젠가 TOPIK 6급도 딸 수 있을 거예요.",
+    "options": ["공부하는 바람에", "공부하느라고", "공부하다 보면", "공부하더니"],
+    "correct": 2,
+    "explanation": "-다 보면 — «…ib borsangiz»: ish davom ettirilsa, oxir-oqibat natija bo‘lishini bildiradi. -는 바람에 va -느라고 esa sabab, ko‘pincha salbiy natija bilan: 공부하느라고 전화를 못 받았어요."
+  },
+  "2027-01-01": {
+    "question": "🇰🇷 고급 · Ibora. «새해 계획을 세웠지만 이번에도 작심삼일이었어요.» Bu gapdagi 작심삼일 nimani anglatadi?",
+    "options": ["Rejani uch kunda to‘liq bajardim", "Qat’iy qarorim uzoqqa bormadi", "Rejani uch kun o‘ylab tuzdim", "Rejani uch kunga kechiktirdim"],
+    "correct": 1,
+    "explanation": "작심삼일 (作心三日) — «qaror uch kunga yetmaydi»: qat’iy qilingan qaror tez susayadi, niyat mustahkam emas. 作心 — qaror qilmoq, 三日 — uch kun."
+  },
+  "2027-01-02": {
+    "question": "🇰🇷 고급 · Grammatika. «Yangi yilni qanday o‘tkazishingiz o‘z niyatingizga bog‘liq» ma’nosini beradigan shaklni tanlang: 새해를 어떻게 보낼지는 ( ).",
+    "options": ["마음먹기 십상이에요", "마음먹을 법해요", "마음먹기 일쑤예요", "마음먹기 나름이에요"],
+    "correct": 3,
+    "explanation": "-기 나름이다 — «…ga bog‘liq»: natija qanday harakat qilishingizga bog‘liq. -기 십상이다 esa yomon hol yuz berishi oson: 적어 두지 않으면 잊어버리기 십상이에요."
+  },
+  "2027-01-03": {
+    "question": "🇰🇷 초급 · So‘z tuzilishi. 교실, 화장실, 사무실 so‘zlaridagi -실 (室) qismi nimani bildiradi?",
+    "options": ["Bino", "Maydon", "Xona", "Do‘kon"],
+    "correct": 2,
+    "explanation": "실 (室) — «xona»: 교실 — sinf xonasi, 사무실 — idora, 화장실 — hojatxona, 침실 — yotoq xonasi, 회의실 — majlislar xonasi."
   }
 }
