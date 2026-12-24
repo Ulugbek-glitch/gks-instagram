@@ -1,46 +1,4 @@
 {
-  "2026-12-10": {
-    "question": "🇰🇷 중급 · Grammatika. «Kechikib qolishdan xavotirlanib» ma’nosini beradigan shaklni tanlang: 수업에 ( ) 택시를 탔어요.",
-    "options": ["늦으려고", "늦을까 봐", "늦어도", "늦는 동안"],
-    "correct": 1,
-    "explanation": "-(으)ㄹ까 봐 — biror narsa bo‘lishidan xavotirlanib: «darsga kechikmay deb taksiga o‘tirdim». -(으)려고 esa maqsadni bildiradi: 늦으려고 — «kechikish uchun»."
-  },
-  "2026-12-11": {
-    "question": "🇰🇷 고급 · Ibora. «결과도 안 나왔는데 벌써 김칫국부터 마시네요.» Bu gap nimani anglatadi?",
-    "options": ["Natijadan xavotirlanyapsiz", "Ovqatni sho‘rvadan boshlayapsiz", "Natija aniq bo‘lmasdan oldindan quvonyapsiz", "Hech narsaga e’tibor bermayapsiz"],
-    "correct": 2,
-    "explanation": "Maqoldan: 떡 줄 사람은 생각도 않는데 김칫국부터 마신다 — «tteok (guruch pishirig‘i) beradigan odam o‘ylab ham ko‘rmagan, siz esa kimchi suvini ichyapsiz». Ya’ni natija aniq bo‘lmay turib quvonmoq."
-  },
-  "2026-12-12": {
-    "question": "🇰🇷 고급 · Grammatika. «Maqtov u yoqda tursin, faqat tanbeh eshitdim» ma’nosini beradigan shaklni tanlang: 칭찬을 ( ) 혼만 났어요.",
-    "options": ["받는 반면에", "받다 보면", "받을수록", "받기는커녕"],
-    "correct": 3,
-    "explanation": "-기는커녕 — «…u yoqda tursin»: kutilgan narsa bo‘lmadi, aksincha yomonrog‘i bo‘ldi. -는 반면에 esa ikki holatni qiyoslaydi: 형은 키가 큰 반면에 동생은 작아요."
-  },
-  "2026-12-13": {
-    "question": "🇰🇷 초급 · So‘z tuzilishi. 외할머니, 외할아버지, 외삼촌 so‘zlaridagi 외- (外) qismi nimani bildiradi?",
-    "options": ["Ota tomon", "Ona tomon", "Yoshi katta", "Uzoq qarindosh"],
-    "correct": 1,
-    "explanation": "외 (外) — «tashqi». Ona tomon qarindoshlarni ota tomondagilardan ajratish uchun nom oldiga 외- qo‘shiladi: 외할머니 — onaning onasi, 외삼촌 — tog‘a. Ona tomon oila — 외가."
-  },
-  "2026-12-14": {
-    "question": "🇰🇷 초급 · So‘z. Siz yigitsiz va akangiz haqida gapiryapsiz. Bo‘sh joyga mos so‘zni tanlang: 제 ___ 이름은 민수예요.",
-    "options": ["오빠", "누나", "형", "언니"],
-    "correct": 2,
-    "explanation": "Yigit akasini 형, qiz esa 오빠 deydi. Opani yigit 누나, qiz esa 언니 deydi. Bu so‘zlar bilan yoshi kattaroq yaqin tanishlarga ham murojaat qilinadi."
-  },
-  "2026-12-15": {
-    "question": "🇰🇷 초급 · Grammatika. Do‘stingizni kinoga taklif qilyapsiz: «Dam olish kuni birga kino ko‘ramizmi?» Mos shaklni tanlang: 주말에 같이 영화를 ( )?",
-    "options": ["봤어요", "볼까요", "보세요", "봐야 해요"],
-    "correct": 1,
-    "explanation": "-(으)ㄹ까요? — birga biror ish qilishni taklif qilish: «ko‘ramizmi?». 보세요 — iltimos yoki buyruq («ko‘ring»), 봤어요 — o‘tgan zamon («ko‘rdingizmi?»)."
-  },
-  "2026-12-16": {
-    "question": "🇰🇷 중급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 늦게 일어나서 학교 버스를 ___.",
-    "options": ["잃어버렸어요", "잊어버렸어요", "떨어뜨렸어요", "놓쳤어요"],
-    "correct": 3,
-    "explanation": "놓치다 — transportga ulgurmay qolmoq yoki imkoniyatni qo‘ldan boy bermoq: 버스를 놓쳤어요. 잃어버리다 — narsani yo‘qotmoq (지갑을 잃어버렸어요), 잊어버리다 — unutmoq."
-  },
   "2026-12-17": {
     "question": "🇰🇷 중급 · Grammatika. «Ertaroq yo‘lga chiqsam bo‘lardi» degan afsusni bildiradigan shaklni tanlang: 길이 많이 막히네요. 좀 더 일찍 ( ).",
     "options": ["출발할 걸 그랬어요", "출발하는 편이에요", "출발하는 중이에요", "출발하나 봐요"],
@@ -148,5 +106,47 @@
     "options": ["Bino", "Maydon", "Xona", "Do‘kon"],
     "correct": 2,
     "explanation": "실 (室) — «xona»: 교실 — sinf xonasi, 사무실 — idora, 화장실 — hojatxona, 침실 — yotoq xonasi, 회의실 — majlislar xonasi."
+  },
+  "2027-01-04": {
+    "question": "🇰🇷 초급 · So‘z. Yanvar boshida koreys do‘stingizni Yangi yil bilan tabriklayapsiz. Bo‘sh joyga mos so‘zni tanlang: 새해 복 많이 ___.",
+    "options": ["주세요", "받으세요", "하세요", "보세요"],
+    "correct": 1,
+    "explanation": "새해 복 많이 받으세요 — Yangi yil tabrigi, so‘zma-so‘z «yangi yilda ko‘p baxt-baraka (복) oling». 받다 — olmoq, 주다 — bermoq: 주세요 — «bering»."
+  },
+  "2027-01-05": {
+    "question": "🇰🇷 초급 · Grammatika. Buvingiz hozir uxlayaptilar. Hurmat shaklini tanlang: 할머니께서 지금 ( ).",
+    "options": ["자요", "드세요", "계세요", "주무세요"],
+    "correct": 3,
+    "explanation": "자다 ning hurmat shakli — 주무시다: 할머니께서 주무세요. Xuddi shunday: 먹다 → 드시다, 있다 → 계시다. 께서 — hurmat qilinadigan ega uchun 이/가 o‘rnida keladi."
+  },
+  "2027-01-06": {
+    "question": "🇰🇷 중급 · So‘z. Bo‘sh joyga mos so‘zni tanlang: 처음에는 힘들었지만 이제 한국 생활에 잘 ___했어요.",
+    "options": ["적응", "참석", "참가", "지원"],
+    "correct": 0,
+    "explanation": "적응하다 — yangi muhit yoki sharoitga moslashmoq: 한국 생활에 적응했어요. 참석하다 — yig‘ilish yoki marosimda qatnashmoq (결혼식에 참석하다), 참가하다 — musobaqa yoki tanlovda ishtirok etmoq."
+  },
+  "2027-01-07": {
+    "question": "🇰🇷 중급 · Grammatika. «GKS natijasi chiqishi bilanoq darhol xabar beraman» ma’nosini beradigan shaklni tanlang: GKS 결과가 ( ) 바로 알려 드릴게요.",
+    "options": ["나오는 바람에", "나오느라고", "나오는 대로", "나올수록"],
+    "correct": 2,
+    "explanation": "-는 대로 — «…ishi bilanoq»: bir ish bo‘lishi bilan keyingisi darhol qilinadi, ko‘pincha va’da yoki iltimos bilan. Ikkinchi ma’nosi — «…gandek»: 들은 대로 — «eshitganimdek»."
+  },
+  "2027-01-08": {
+    "question": "🇰🇷 고급 · Ibora. «TOPIK I 문제는 이제 저한테 식은 죽 먹기예요.» Bu gapdagi 식은 죽 먹기 nimani anglatadi?",
+    "options": ["Kutilmaganda qiyin ish", "Juda oson ish", "Zerikarli, bir xil ish", "Ko‘p vaqt oladigan ish"],
+    "correct": 1,
+    "explanation": "식은 죽 먹기 — so‘zma-so‘z «sovigan bo‘tqa (죽) yeyish»: og‘izni kuydirmaydi, oson yeyiladi. Ma’nosi — «juda oson ish». Ma’nodoshi — 누워서 떡 먹기."
+  },
+  "2027-01-09": {
+    "question": "🇰🇷 고급 · Grammatika. «Yaxshiyamki soyabon olib chiqqan ekanman, aks holda yomg‘irda butunlay ho‘l bo‘lardim» ma’nosini beradigan shaklni tanlang: 우산을 ( ) 비를 다 맞을 뻔했어요.",
+    "options": ["가져왔기에 망정이지", "가져온 탓에", "가져왔더라면", "가져오더라도"],
+    "correct": 0,
+    "explanation": "-기에 망정이지 — «yaxshiyamki …, aks holda …»; ko‘pincha -(으)ㄹ 뻔했다 bilan keladi. -았더라면 esa bo‘lmagan holatni faraz qiladi: 우산을 안 가져왔더라면 비를 맞았을 거예요."
+  },
+  "2027-01-10": {
+    "question": "🇰🇷 중급 · So‘z tuzilishi. 교통비, 생활비, 학비 so‘zlaridagi -비 (費) qismi nimani bildiradi?",
+    "options": ["Nisbat, ulush", "Daromad, maosh", "Chegirma, imtiyoz", "Xarajat, sarflanadigan pul"],
+    "correct": 3,
+    "explanation": "-비 (費) — «xarajat»: 교통비 — yo‘l xarajati, 생활비 — yashash xarajati, 학비 — o‘qish to‘lovi, 식비 — ovqat xarajati. 비율 (比率) dagi 비 (比) esa «solishtirish, nisbat»."
   }
 }
